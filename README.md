@@ -26,10 +26,24 @@ Manual invoice processing takes time and can cause errors in invoice number, dat
     * Validate dates, totals and missing fields.
     * Allow manual corrections.
     * Export  reviewed information as JSON.
-Run locally:
+ Run locally:
     pip install -r requirements.txt
-    stream lit run app.py
-    
+    streamlit run app.py
+
+5.How I checked it works:
+  I tested the application using synthetic invoice examples.
+  Code:
+   pytest -q
+
+6. Results: 6 tests passed
+   Tests cover field extraction, missing information, data validation and calculation mismatches.
+
+7.How I used AI tools
+  I used AI assistance for planning, code development, identifying edge case and documentation. The application uses OCR, regular  
+  expressions and python validation rules rather than a generative AI  API.
+  
+8.Demo: <link to 3-5 minutes video>
+
 
     
     
